@@ -1,0 +1,36 @@
+# Sistema de Gestão de Biblioteca
+
+Sistema desenvolvido em Python para gestão de bibliotecas, permitindo cadastro, consulta e empréstimo de livros, bem como registro de usuários.
+
+## Funcionalidades
+
+- ✅ Cadastro de livros (título, autor, ano, exemplares)
+- ✅ Cadastro de usuários (nome, CPF)
+- ✅ Empréstimo de livros com controle de disponibilidade
+- ✅ Devolução de livros
+- ✅ Consultas por título, autor e empréstimos ativos
+- ✅ Persistência em arquivos JSON
+- ✅ Interface de linha de comando
+
+## Estrutura do Projeto
+
+M2/
+├── main.py # Interface principal
+├── models/ # Modelos de dados
+├── services/ # Lógica de negócio
+├── storage/ # Persistência de dados
+├── tests/ # Testes unitários
+└── requirements.txt # Dependências
+
+## Como Executar
+
+1. Clone o repositório
+2. Instale as dependências:
+   ```bash
+   pip install -r requirements.txt
+
+## bash
+
+python main.py
+
+pytest tests/ -v

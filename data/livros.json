@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "senhor dos aneis a sociedade do anel",
+    "primeiro_autor": "tolkien",
+    "ano_publicacao": 1970,
+    "exemplares_total": 6000,
+    "exemplares_disponiveis": 6000
+  },
+  {
+    "titulo": "senhor dos aneis as duas torres",
+    "primeiro_autor": "tolkien",
+    "ano_publicacao": 1975,
+    "exemplares_total": 8000,
+    "exemplares_disponiveis": 8000
+  },
+  {
+    "titulo": "senhor dos aneis o retorno do rei",
+    "primeiro_autor": "tolkien",
+    "ano_publicacao": 1990,
+    "exemplares_total": 1000000,
+    "exemplares_disponiveis": 1000000
+  }
+]
